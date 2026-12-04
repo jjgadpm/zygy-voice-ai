@@ -17,9 +17,9 @@ services:
       - key: TTS_MODEL
         value: "gemini-3.8-flash-tts"
       - key: EXTENSIONS
-        value: "[{\"p\":\"1\",\"m\":\"2\",\"g\":\"שלום אני צירוף טהור של טימטום שאל אותי כל דבר ובסיום הקש סולמית\",\"x\":\"\"}]"
+        value: "[{\"p\":\"1\",\"m\":\"2\",\"g\":\"שלום אני צירוף טהור של טימטום שאל אותי כל דבר ובסיום הקש סולמית ארוך\",\"x\":\"\"}]"
       - key: MAX_WORDS
-        value: "200"
+        value: "30"
       - key: EXTRA_INSTRUCTION
         value: ""
       - key: GEMINI_API_KEYS
